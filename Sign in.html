@@ -42,7 +42,6 @@
                 <h1>Welcome Back!</h1>
                 <p>Sign in to continue your gaming journey</p>
             </div>
-            
             <div class="c">
                 <form id="myForm" onsubmit="saveData(event)">
                     <div class="f">
@@ -87,7 +86,17 @@
             </div>
         </div>
     </div>
-    
+    <footer class="main-footer">
+        <div class="name-group">
+            <h3>Team-group</h3>
+            <div class="social-icons">
+                <div class="icon-circle"><i class="fab fa-facebook-f"></i></div>
+                <div class="icon-circle"><i class="fab fa-twitter"></i></div>
+                <div class="icon-circle"><i class="fab fa-instagram"></i></div>
+                <div class="icon-circle"><i class="fab fa-linkedin-in"></i></div>
+            </div>
+        </div>
+    </footer>
     <script>
         const emailInput = document.getElementById('Email');
         const passwordInput = document.getElementById('Password');
@@ -101,14 +110,11 @@
                 passwordInput.value = savedPassword;
             }
         });
-
         function saveData(event) {
             event.preventDefault();
-            
             localStorage.setItem('userEmail', emailInput.value);
             localStorage.setItem('userPassword', passwordInput.value);
-            
-            alert('Data saved successfully.');
+            window.location.href = 'index.html';
         }
     </script>
 </body>

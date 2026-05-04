@@ -5,5 +5,5 @@ if (localStorage.getItem('darkmode') === 'active') {
 themeSwitch.addEventListener('click', () => {
     document.body.classList.toggle('darkmode');
     const isDark = document.body.classList.contains('darkmode');
-    localStorage.setItem('darkmode', isDark ? 'active' : null);
+    localStorage.setItem('darkmode', isDark ? 'active' : 'inactive');
 });
